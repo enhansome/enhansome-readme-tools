@@ -19,7 +19,7 @@
             "open_issues": 296,
             "owner": "anuraghazra",
             "repo": "github-readme-stats",
-            "stars": 79846,
+            "stars": 79847,
             "topics": [
               "dynamic",
               "profile-readme",
@@ -348,6 +348,34 @@
         },
         {
           "node_type": "item",
+          "title": "GitHub Readme Contribution Merger",
+          "description": "Merge multiple GitHub users' contribution graphs into one customizable SVG heatmap.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Merge multiple GitHub users' contribution graphs into a single SVG heatmap for your readme.",
+            "homepage": "https://github-contribution-merger.apoorvdarshan.com",
+            "id": 1154986136,
+            "language": "HTML",
+            "license": "MIT",
+            "last_commit": "2026-10-11T00:51:57Z",
+            "open_issues": 0,
+            "owner": "apoorvdarshan",
+            "repo": "github-readme-contribution-merger",
+            "stars": 16,
+            "topics": [
+              "github",
+              "github-contributions",
+              "github-readme",
+              "heatmap",
+              "profile-readme",
+              "svg"
+            ]
+          },
+          "first_seen": "2026-11-30T20:29:58.004Z"
+        },
+        {
+          "node_type": "item",
           "title": "GitHub Readme Telegram",
           "description": "Showcase your Telegram presence with beautiful, dynamic preview cards.",
           "children": [],
@@ -358,7 +386,7 @@
             "id": 975094305,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-02T09:22:44Z",
+            "last_commit": "2026-11-30T09:20:55Z",
             "open_issues": 1,
             "owner": "Malith-Rukshan",
             "repo": "telegram-card",
@@ -467,7 +495,7 @@
             "id": 1193669801,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2026-11-26T23:28:56Z",
+            "last_commit": "2026-11-30T14:54:37Z",
             "open_issues": 0,
             "owner": "Bittu5134",
             "repo": "GH-Follow-Tracker",
@@ -534,7 +562,7 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2025-10-28T10:27:15Z",
-            "open_issues": 409,
+            "open_issues": 408,
             "owner": "rahuldkjain",
             "repo": "github-profile-readme-generator",
             "stars": 24492,
@@ -566,7 +594,7 @@
             "open_issues": 10,
             "owner": "maurodesouza",
             "repo": "profile-readme-generator",
-            "stars": 4639,
+            "stars": 4640,
             "topics": [
               "generator",
               "github",
@@ -746,8 +774,8 @@
             "id": 780794188,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-22T18:13:07Z",
-            "open_issues": 13,
+            "last_commit": "2026-11-30T14:46:58Z",
+            "open_issues": 16,
             "owner": "nanolaba",
             "repo": "readme-generator",
             "stars": 11,
@@ -821,7 +849,7 @@
             "open_issues": 0,
             "owner": "gautamkrishnar",
             "repo": "blog-post-workflow",
-            "stars": 3455,
+            "stars": 3457,
             "topics": [
               "activity",
               "blog",
@@ -863,7 +891,7 @@
             "open_issues": 12,
             "owner": "jamesgeorge007",
             "repo": "github-activity-readme",
-            "stars": 968,
+            "stars": 969,
             "topics": [
               "activity",
               "github-action",
@@ -969,7 +997,7 @@
             "id": 833710441,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T12:51:32Z",
+            "last_commit": "2026-11-30T12:47:35Z",
             "open_issues": 10,
             "owner": "TheDanniCraft",
             "repo": "activity-log",
@@ -1074,11 +1102,11 @@
             "id": 7910045,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T11:08:27Z",
-            "open_issues": 298,
+            "last_commit": "2026-11-30T14:39:03Z",
+            "open_issues": 299,
             "owner": "badges",
             "repo": "shields",
-            "stars": 27454,
+            "stars": 27457,
             "topics": [
               "badge",
               "badge-maker",
@@ -1106,7 +1134,7 @@
             "open_issues": 0,
             "owner": "Ileriayo",
             "repo": "markdown-badges",
-            "stars": 17231,
+            "stars": 17232,
             "topics": [
               "badges-markdown",
               "branding",
@@ -1135,7 +1163,7 @@
             "open_issues": 0,
             "owner": "jwenjian",
             "repo": "visitor-badge",
-            "stars": 908,
+            "stars": 907,
             "topics": [
               "glitch-me",
               "pybadge",
@@ -1209,7 +1237,7 @@
             "open_issues": 10,
             "owner": "my-badges",
             "repo": "my-badges",
-            "stars": 227,
+            "stars": 226,
             "topics": [
               "github",
               "github-profile",
@@ -1263,10 +1291,10 @@
             "language": "JavaScript",
             "license": "CC0-1.0",
             "last_commit": "2026-11-29T01:03:06Z",
-            "open_issues": 1050,
+            "open_issues": 1056,
             "owner": "simple-icons",
             "repo": "simple-icons",
-            "stars": 26302,
+            "stars": 26303,
             "topics": [
               "brand",
               "brand-assets",
@@ -1367,7 +1395,7 @@
             "open_issues": 2,
             "owner": "leviarista",
             "repo": "github-profile-header-generator",
-            "stars": 1373,
+            "stars": 1375,
             "topics": [
               "banner-generator",
               "github",
@@ -1432,7 +1460,7 @@
             "open_issues": 4,
             "owner": "PiyushSuthar",
             "repo": "github-readme-quotes",
-            "stars": 632,
+            "stars": 633,
             "topics": [
               "github",
               "github-readme",
@@ -1461,7 +1489,7 @@
             "open_issues": 3,
             "owner": "JeffreyCA",
             "repo": "spotify-recently-played-readme",
-            "stars": 476,
+            "stars": 475,
             "topics": [
               "hacktoberfest",
               "profile-readme",
@@ -1486,7 +1514,7 @@
             "open_issues": 8,
             "owner": "tthn0",
             "repo": "Spotify-Readme",
-            "stars": 403,
+            "stars": 402,
             "topics": [
               "api",
               "css",
@@ -1511,7 +1539,7 @@
             "id": 365424046,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T11:00:52Z",
+            "last_commit": "2026-11-30T12:22:36Z",
             "open_issues": 2,
             "owner": "yogeshwaran01",
             "repo": "github-stats-terminal-style",
@@ -1562,7 +1590,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:30:06.993Z",
+    "last_updated": "2026-11-30T20:29:58.004Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome readme tools. ✌",
@@ -1570,11 +1598,11 @@
       "id": 341474868,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-05-01T04:07:43Z",
-      "open_issues": 24,
+      "last_commit": "2026-11-30T09:06:34Z",
+      "open_issues": 17,
       "owner": "dhyeythumar",
       "repo": "awesome-readme-tools",
-      "stars": 281,
+      "stars": 280,
       "topics": [
         "awesome",
         "awesome-list",
@@ -1583,7 +1611,7 @@
         "readme-tools"
       ]
     },
-    "original_repository_sha": "4d577fcf930a3a40e0cbd01a79efde2514e7c78e",
+    "original_repository_sha": "60b426cf472d2752b1d309a1a4c15f6f09c7d6ea",
     "enhanced_repository": "enhansome/enhansome-readme-tools",
     "enhanced_repository_description": null,
     "title": "Awesome README Tools with stars"
